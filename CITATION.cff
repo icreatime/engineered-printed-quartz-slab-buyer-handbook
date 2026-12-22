@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you cite these engineered printed quartz slab specifications or checklists, please reference Eterna Stone."
+title: "Engineered 3D-Printed Quartz Slab Importer & Fabricator Specification Handbook"
+version: "2026.12"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+url: "https://eterna-stone.com/guides/"
+repository-code: "https://github.com/icreatime/engineered-printed-quartz-slab-buyer-handbook"
+authors:
+  - name: "Foshan Hengyi Stone Co., Ltd. (Eterna Stone)"
+    city: "Foshan"
+    region: "Guangdong"
+    country: "CN"
+  - family-names: "Long"
+    given-names: "Wuyang"
