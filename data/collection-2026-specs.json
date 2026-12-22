@@ -1,0 +1,3316 @@
+{
+  "schema_version": "2026.12",
+  "generated_at": "2026-12-23",
+  "publisher": {
+    "brand": "Eterna Stone",
+    "brand_zh": "艾纳诗顿",
+    "legal_name_en": "Foshan Hengyi Stone Co., Ltd.",
+    "legal_name_zh": "佛山市恒逸石业有限公司",
+    "location": "Foshan, Guangdong, China",
+    "url": "https://eterna-stone.com/"
+  },
+  "material_statement": "3D-printed quartz stone (engineered quartz). The body is tinted to match the face; the surface detail is printed.",
+  "total_active_designs": 154,
+  "live_tools": {
+    "visual_stone_photo_search": "https://eterna-stone.com/search/",
+    "white_label_pdf_catalogue_and_4k_jpg": "https://eterna-stone.com/catalog/",
+    "20gp_container_loading_calculator": "https://eterna-stone.com/slab/#container-calculator",
+    "custom_window_proof_workflow": "https://eterna-stone.com/custom/",
+    "llms_txt": "https://eterna-stone.com/llms.txt"
+  },
+  "designs": [
+    {
+      "color_code": "2026010101",
+      "name_en": "Calacatta Gold",
+      "name_zh": "鱼肚金",
+      "colorway": null,
+      "family": "gold",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010101/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010101.md"
+    },
+    {
+      "color_code": "2026010102",
+      "name_en": "Calacatta Dorato",
+      "name_zh": "山月映石",
+      "colorway": null,
+      "family": "gold",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010102/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010102.md"
+    },
+    {
+      "color_code": "2026010103",
+      "name_en": "Thousand Snow",
+      "name_zh": "千雪",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010103/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010103.md"
+    },
+    {
+      "color_code": "2026010104",
+      "name_en": "Black And Gold Haze",
+      "name_zh": "墨金岚",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010104/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010104.md"
+    },
+    {
+      "color_code": "2026010105",
+      "name_en": "Portoro Brecciato Mono",
+      "name_zh": "黑白裂影",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "bold",
+        "network"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010105/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010105.md"
+    },
+    {
+      "color_code": "2026010106",
+      "name_en": "Bardiglio Nuvolato Glacier",
+      "name_zh": "冰河灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010106/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010106.md"
+    },
+    {
+      "color_code": "2026010107",
+      "name_en": "Breccia Noisette Cloud",
+      "name_zh": "浅金云砾",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010107/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010107.md"
+    },
+    {
+      "color_code": "2026010108",
+      "name_en": "Emperador Light Lattice",
+      "name_zh": "浅咖银网",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Brown ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010108/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010108.md"
+    },
+    {
+      "color_code": "2026010109",
+      "name_en": "Fior Di Bosco Branch",
+      "name_zh": "银枝咖灰",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Brown ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010109/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010109.md"
+    },
+    {
+      "color_code": "2026010110",
+      "name_en": "Arabescato Orobico Graphite",
+      "name_zh": "山河墨韵",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "bold",
+        "flow"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010110/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010110.md"
+    },
+    {
+      "color_code": "2026010111",
+      "name_en": "Marron Glace Taupe",
+      "name_zh": "素咖褐影",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Brown ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010111/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010111.md"
+    },
+    {
+      "color_code": "2026010112",
+      "name_en": "Cloudy Grey Pearl",
+      "name_zh": "浅岚灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010112/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010112.md"
+    },
+    {
+      "color_code": "2026010113",
+      "name_en": "Silver Wave Strata",
+      "name_zh": "银山叠浪",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow",
+        "layered"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010113/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010113.md"
+    },
+    {
+      "color_code": "2026010114",
+      "name_en": "Marron Emperador Moka",
+      "name_zh": "深咖素岩",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine",
+        "speckle"
+      ],
+      "look_descriptor_en": "Brown ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010114/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010114.md"
+    },
+    {
+      "color_code": "2026010115",
+      "name_en": "Calacatta Gold Ribbon",
+      "name_zh": "圣保罗金",
+      "colorway": null,
+      "family": "gold",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026010115/",
+      "markdown_url": "https://eterna-stone.com/collection/2026010115.md"
+    },
+    {
+      "color_code": "2026020101",
+      "name_en": "Roman Travertine",
+      "name_zh": "罗马洞石",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020101/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020101.md"
+    },
+    {
+      "color_code": "2026020102",
+      "name_en": "Calacatta Borghini",
+      "name_zh": "冰山白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020102/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020102.md"
+    },
+    {
+      "color_code": "2026020103",
+      "name_en": "Sivec White",
+      "name_zh": "南斯拉夫白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020103/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020103.md"
+    },
+    {
+      "color_code": "2026020104",
+      "name_en": "Emperador Light Veil",
+      "name_zh": "暖纱棕",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Brown ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020104/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020104.md"
+    },
+    {
+      "color_code": "2026020105",
+      "name_en": "Rosso Verona Speckle",
+      "name_zh": "赤金星砂",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Pink ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020105/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020105.md"
+    },
+    {
+      "color_code": "2026020106",
+      "name_en": "Grigio Marquina Thread",
+      "name_zh": "墨玉银丝",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020106/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020106.md"
+    },
+    {
+      "color_code": "2026020107",
+      "name_en": "Calacatta Cielo Gold Vein",
+      "name_zh": "冰川金脉",
+      "colorway": null,
+      "family": "gold",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Grey ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020107/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020107.md"
+    },
+    {
+      "color_code": "2026020108",
+      "name_en": "Cloudy Grey Dawn",
+      "name_zh": "晨雾灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020108/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020108.md"
+    },
+    {
+      "color_code": "2026020109",
+      "name_en": "Breccia Rosata Lattice",
+      "name_zh": "玫瑰晶网",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "network",
+        "speckle"
+      ],
+      "look_descriptor_en": "Pink ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020109/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020109.md"
+    },
+    {
+      "color_code": "2026020110",
+      "name_en": "Bronzo Imperiale Linea",
+      "name_zh": "古铜金丝",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "fine",
+        "layered"
+      ],
+      "look_descriptor_en": "Brown ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020110/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020110.md"
+    },
+    {
+      "color_code": "2026020111",
+      "name_en": "Grand Antique Vein",
+      "name_zh": "墨雪映山",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020111/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020111.md"
+    },
+    {
+      "color_code": "2026020112",
+      "name_en": "Grigio Siderale Blue",
+      "name_zh": "蓝灰云砾",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Blue ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020112/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020112.md"
+    },
+    {
+      "color_code": "2026020113",
+      "name_en": "Palissandro Tigrato Gold",
+      "name_zh": "金褐流纹",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020113/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020113.md"
+    },
+    {
+      "color_code": "2026020114",
+      "name_en": "Bronzo Imperiale Earth",
+      "name_zh": "金褐岩影",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Brown ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020114/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020114.md"
+    },
+    {
+      "color_code": "2026020115",
+      "name_en": "Breccia Capraia",
+      "name_zh": "紫绡白",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "network",
+        "speckle"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026020115/",
+      "markdown_url": "https://eterna-stone.com/collection/2026020115.md"
+    },
+    {
+      "color_code": "2026030101",
+      "name_en": "Taj Mahal",
+      "name_zh": "镜湖春晓",
+      "colorway": "warm grey",
+      "family": "taj",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030101/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030101.md"
+    },
+    {
+      "color_code": "2026030102",
+      "name_en": "Taj Mahal",
+      "name_zh": "镜湖春晓",
+      "colorway": "warm beige",
+      "family": "taj",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030102/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030102.md"
+    },
+    {
+      "color_code": "2026030103",
+      "name_en": "Taj Mahal",
+      "name_zh": "镜湖春晓",
+      "colorway": "cool grey",
+      "family": "taj",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030103/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030103.md"
+    },
+    {
+      "color_code": "2026030104",
+      "name_en": "Fior Di Bosco Cloud",
+      "name_zh": "岚峰灰",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030104/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030104.md"
+    },
+    {
+      "color_code": "2026030105",
+      "name_en": "Breccia Grey Silver",
+      "name_zh": "银灰冰砾",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "flow",
+        "speckle"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030105/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030105.md"
+    },
+    {
+      "color_code": "2026030106",
+      "name_en": "Blue Denim Deep",
+      "name_zh": "深海岩蓝",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030106/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030106.md"
+    },
+    {
+      "color_code": "2026030107",
+      "name_en": "Arabescato Orobico Moka",
+      "name_zh": "咖啡流云",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow",
+        "layered"
+      ],
+      "look_descriptor_en": "Brown ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030107/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030107.md"
+    },
+    {
+      "color_code": "2026030108",
+      "name_en": "Rosa Antico Sand",
+      "name_zh": "暖玫瑰砂",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow",
+        "speckle"
+      ],
+      "look_descriptor_en": "Pink ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030108/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030108.md"
+    },
+    {
+      "color_code": "2026030109",
+      "name_en": "Breccia Oniciata Cream",
+      "name_zh": "浅金云石",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine",
+        "speckle"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030109/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030109.md"
+    },
+    {
+      "color_code": "2026030110",
+      "name_en": "Pietra Serena Warm",
+      "name_zh": "暖影灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030110/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030110.md"
+    },
+    {
+      "color_code": "2026030111",
+      "name_en": "Calacatta Miele Branch",
+      "name_zh": "奶油金枝",
+      "colorway": null,
+      "family": "gold",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Warm ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030111/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030111.md"
+    },
+    {
+      "color_code": "2026030112",
+      "name_en": "Silver Wave Gold",
+      "name_zh": "墨金流沙",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow",
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030112/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030112.md"
+    },
+    {
+      "color_code": "2026030113",
+      "name_en": "Grand Antique Flow",
+      "name_zh": "黑白流峰",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "bold",
+        "flow"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030113/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030113.md"
+    },
+    {
+      "color_code": "2026030114",
+      "name_en": "Fior Di Bosco Dusk",
+      "name_zh": "暮岩银脉",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030114/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030114.md"
+    },
+    {
+      "color_code": "2026030115",
+      "name_en": "Calacatta Nuvolato",
+      "name_zh": "云幕白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold",
+        "flow"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026030115/",
+      "markdown_url": "https://eterna-stone.com/collection/2026030115.md"
+    },
+    {
+      "color_code": "2026040101",
+      "name_en": "Arabescato",
+      "name_zh": "大花白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040101/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040101.md"
+    },
+    {
+      "color_code": "2026040102",
+      "name_en": "Angel Wing",
+      "name_zh": "天使之翼",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040102/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040102.md"
+    },
+    {
+      "color_code": "2026040103",
+      "name_en": "Statuario Extra",
+      "name_zh": "安第斯山白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040103/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040103.md"
+    },
+    {
+      "color_code": "2026040104",
+      "name_en": "Bianco Carrara Branch",
+      "name_zh": "雪枝白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold",
+        "network"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040104/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040104.md"
+    },
+    {
+      "color_code": "2026040105",
+      "name_en": "Emperador Grey Web",
+      "name_zh": "烟灰蛛网",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040105/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040105.md"
+    },
+    {
+      "color_code": "2026040106",
+      "name_en": "Crema Marfil Gold Vein",
+      "name_zh": "金枝米黄",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Warm ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040106/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040106.md"
+    },
+    {
+      "color_code": "2026040107",
+      "name_en": "Ceppo Silver Speckle",
+      "name_zh": "星砂青灰",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040107/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040107.md"
+    },
+    {
+      "color_code": "2026040108",
+      "name_en": "Grigio Egeo Silver",
+      "name_zh": "青岚细脉",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040108/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040108.md"
+    },
+    {
+      "color_code": "2026040109",
+      "name_en": "Botticino Semiclassico Oat",
+      "name_zh": "燕麦米灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040109/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040109.md"
+    },
+    {
+      "color_code": "2026040110",
+      "name_en": "Grey Ash Smoke",
+      "name_zh": "炭雾灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040110/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040110.md"
+    },
+    {
+      "color_code": "2026040111",
+      "name_en": "Nero Marquina Linea",
+      "name_zh": "黑岩银线",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040111/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040111.md"
+    },
+    {
+      "color_code": "2026040112",
+      "name_en": "Teak Wood Beige",
+      "name_zh": "木纹米黄",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040112/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040112.md"
+    },
+    {
+      "color_code": "2026040113",
+      "name_en": "Striato Grigio Silver",
+      "name_zh": "银丝云纹",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040113/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040113.md"
+    },
+    {
+      "color_code": "2026040114",
+      "name_en": "Nero Marquina Thread",
+      "name_zh": "墨夜细脉",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040114/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040114.md"
+    },
+    {
+      "color_code": "2026040115",
+      "name_en": "Arabescato Glazed",
+      "name_zh": "冰脉白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026040115/",
+      "markdown_url": "https://eterna-stone.com/collection/2026040115.md"
+    },
+    {
+      "color_code": "2026050102",
+      "name_en": "Lavala White",
+      "name_zh": "拉瓦拉白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050102/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050102.md"
+    },
+    {
+      "color_code": "2026050103",
+      "name_en": "Taj Mahal",
+      "name_zh": "镜湖春晓",
+      "colorway": null,
+      "family": "taj",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050103/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050103.md"
+    },
+    {
+      "color_code": "2026050104",
+      "name_en": "Grigio Carnico Inverse",
+      "name_zh": "墨枝白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold",
+        "layered"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050104/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050104.md"
+    },
+    {
+      "color_code": "2026050105",
+      "name_en": "Pietra Grey Gold Thread",
+      "name_zh": "玄岩细金",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050105/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050105.md"
+    },
+    {
+      "color_code": "2026050106",
+      "name_en": "Arabescato Orobico Earth",
+      "name_zh": "暮山叠影",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "bold",
+        "flow"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050106/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050106.md"
+    },
+    {
+      "color_code": "2026050107",
+      "name_en": "Breccia Nera Crystal",
+      "name_zh": "墨棕晶砾",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Warm ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050107/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050107.md"
+    },
+    {
+      "color_code": "2026050108",
+      "name_en": "Avorio Segesta Ivory",
+      "name_zh": "象牙素纹",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine",
+        "speckle"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050108/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050108.md"
+    },
+    {
+      "color_code": "2026050109",
+      "name_en": "Breccia Violetta Rose",
+      "name_zh": "紫玫冰脉",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "bold",
+        "network"
+      ],
+      "look_descriptor_en": "Pink ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050109/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050109.md"
+    },
+    {
+      "color_code": "2026050110",
+      "name_en": "Breccia Dorata Honey",
+      "name_zh": "金霞云纹",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Warm ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050110/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050110.md"
+    },
+    {
+      "color_code": "2026050111",
+      "name_en": "Emperador Light Cloud",
+      "name_zh": "浅咖云纱",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Brown ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050111/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050111.md"
+    },
+    {
+      "color_code": "2026050112",
+      "name_en": "Emperador Dark Linea",
+      "name_zh": "深咖银丝",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050112/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050112.md"
+    },
+    {
+      "color_code": "2026050113",
+      "name_en": "Breccia Grey Crystal",
+      "name_zh": "晶岩花影",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050113/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050113.md"
+    },
+    {
+      "color_code": "2026050114",
+      "name_en": "Blue Denim Midnight",
+      "name_zh": "夜海蓝",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050114/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050114.md"
+    },
+    {
+      "color_code": "2026050115",
+      "name_en": "Tundra Grey",
+      "name_zh": "苔岚灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026050115/",
+      "markdown_url": "https://eterna-stone.com/collection/2026050115.md"
+    },
+    {
+      "color_code": "2026060101",
+      "name_en": "Volakas",
+      "name_zh": "爵士白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060101/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060101.md"
+    },
+    {
+      "color_code": "2026060102",
+      "name_en": "Calacatta Viola",
+      "name_zh": "维多利亚金",
+      "colorway": null,
+      "family": "gold",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060102/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060102.md"
+    },
+    {
+      "color_code": "2026060103",
+      "name_en": "Taj Mahal",
+      "name_zh": "镜湖春晓",
+      "colorway": "cloud white",
+      "family": "taj",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060103/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060103.md"
+    },
+    {
+      "color_code": "2026060104",
+      "name_en": "Grigio Ondulato Storm",
+      "name_zh": "苍澜灰",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow",
+        "layered"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060104/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060104.md"
+    },
+    {
+      "color_code": "2026060105",
+      "name_en": "Silver Roots Cloud",
+      "name_zh": "云涧银灰",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "bold",
+        "flow"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060105/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060105.md"
+    },
+    {
+      "color_code": "2026060106",
+      "name_en": "Breccia Dorata Mosaic",
+      "name_zh": "鎏金岩砾",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Warm ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060106/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060106.md"
+    },
+    {
+      "color_code": "2026060107",
+      "name_en": "Bianco Lasa Silver Flow",
+      "name_zh": "银雪流云",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "flow",
+        "layered"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060107/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060107.md"
+    },
+    {
+      "color_code": "2026060108",
+      "name_en": "Emperador Grey Linea",
+      "name_zh": "咖啡格纹",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "layered"
+      ],
+      "look_descriptor_en": "Brown ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060108/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060108.md"
+    },
+    {
+      "color_code": "2026060109",
+      "name_en": "Grey Ash Sunset",
+      "name_zh": "暮光暖灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine",
+        "flow"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060109/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060109.md"
+    },
+    {
+      "color_code": "2026060110",
+      "name_en": "Emperador Light Gold Web",
+      "name_zh": "金棕冰网",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "network",
+        "speckle"
+      ],
+      "look_descriptor_en": "Brown ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060110/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060110.md"
+    },
+    {
+      "color_code": "2026060111",
+      "name_en": "Calacatta Grigioblu",
+      "name_zh": "雪岭灰脉",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060111/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060111.md"
+    },
+    {
+      "color_code": "2026060112",
+      "name_en": "Blue Denim Cloud",
+      "name_zh": "蓝海云涌",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Blue ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060112/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060112.md"
+    },
+    {
+      "color_code": "2026060113",
+      "name_en": "Grigio Egeo Glacier",
+      "name_zh": "蓝冰云纹",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Blue ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060113/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060113.md"
+    },
+    {
+      "color_code": "2026060114",
+      "name_en": "Patagonia Ice",
+      "name_zh": "冰晶白",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "bold",
+        "speckle"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060114/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060114.md"
+    },
+    {
+      "color_code": "2026060115",
+      "name_en": "Verde Alpi",
+      "name_zh": "林海绿",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Green ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026060115/",
+      "markdown_url": "https://eterna-stone.com/collection/2026060115.md"
+    },
+    {
+      "color_code": "2026070101",
+      "name_en": "Statuario",
+      "name_zh": "雕刻白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070101/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070101.md"
+    },
+    {
+      "color_code": "2026070102",
+      "name_en": "Calacatta Gold Extra",
+      "name_zh": "鱼肚金 Premium",
+      "colorway": null,
+      "family": "gold",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070102/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070102.md"
+    },
+    {
+      "color_code": "2026070103",
+      "name_en": "Grey Ash Charcoal",
+      "name_zh": "玄影灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070103/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070103.md"
+    },
+    {
+      "color_code": "2026070104",
+      "name_en": "Emperador Light Silver",
+      "name_zh": "咖啡银网",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Brown ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070104/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070104.md"
+    },
+    {
+      "color_code": "2026070105",
+      "name_en": "Breccia Dorata Amber",
+      "name_zh": "琥珀流金",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Warm ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070105/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070105.md"
+    },
+    {
+      "color_code": "2026070106",
+      "name_en": "Marron Glace Smoke",
+      "name_zh": "暮咖灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070106/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070106.md"
+    },
+    {
+      "color_code": "2026070107",
+      "name_en": "Bianco Dolomiti Linear",
+      "name_zh": "素雪纤纹",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070107/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070107.md"
+    },
+    {
+      "color_code": "2026070108",
+      "name_en": "Marron Glace Warm",
+      "name_zh": "暖岩咖灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Brown ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070108/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070108.md"
+    },
+    {
+      "color_code": "2026070109",
+      "name_en": "Blu Di Savoia Deep",
+      "name_zh": "深蓝云影",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070109/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070109.md"
+    },
+    {
+      "color_code": "2026070110",
+      "name_en": "Breccia Pernice Rose",
+      "name_zh": "玫霞云砾",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "flow",
+        "speckle"
+      ],
+      "look_descriptor_en": "Pink ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070110/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070110.md"
+    },
+    {
+      "color_code": "2026070111",
+      "name_en": "Bianco Antico Speckle",
+      "name_zh": "白沙星点",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Grey ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070111/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070111.md"
+    },
+    {
+      "color_code": "2026070113",
+      "name_en": "Palissandro Delicato Veil",
+      "name_zh": "云纱米灰",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow",
+        "layered"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070113/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070113.md"
+    },
+    {
+      "color_code": "2026070114",
+      "name_en": "Silver Travertine",
+      "name_zh": "银丝洞石",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070114/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070114.md"
+    },
+    {
+      "color_code": "2026070115",
+      "name_en": "Blue Denim",
+      "name_zh": "星河蓝",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Blue ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026070115/",
+      "markdown_url": "https://eterna-stone.com/collection/2026070115.md"
+    },
+    {
+      "color_code": "2026080101",
+      "name_en": "Patagonia",
+      "name_zh": "高端潘多拉",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "bold",
+        "speckle"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080101/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080101.md"
+    },
+    {
+      "color_code": "2026080102",
+      "name_en": "Calacatta White",
+      "name_zh": "高端鱼肚白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080102/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080102.md"
+    },
+    {
+      "color_code": "2026080103",
+      "name_en": "Bardiglio Nuvolato Frost",
+      "name_zh": "霜云灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080103/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080103.md"
+    },
+    {
+      "color_code": "2026080104",
+      "name_en": "Breccia Noisette Amber",
+      "name_zh": "琥珀星砾",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "network",
+        "speckle"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080104/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080104.md"
+    },
+    {
+      "color_code": "2026080105",
+      "name_en": "Fior Di Bosco Silver",
+      "name_zh": "烟岚银线",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "flow"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080105/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080105.md"
+    },
+    {
+      "color_code": "2026080106",
+      "name_en": "Forest Wave Gold",
+      "name_zh": "林岩金影",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Brown ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080106/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080106.md"
+    },
+    {
+      "color_code": "2026080107",
+      "name_en": "Nero Antico Crystal",
+      "name_zh": "墨夜星砾",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080107/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080107.md"
+    },
+    {
+      "color_code": "2026080108",
+      "name_en": "Grigio Siderale Speckle",
+      "name_zh": "玄灰晶砂",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080108/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080108.md"
+    },
+    {
+      "color_code": "2026080109",
+      "name_en": "Silver Stream Grey",
+      "name_zh": "银山流纹",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow",
+        "layered"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080109/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080109.md"
+    },
+    {
+      "color_code": "2026080110",
+      "name_en": "Fior Di Bosco Moka",
+      "name_zh": "暮咖云脉",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Brown ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080110/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080110.md"
+    },
+    {
+      "color_code": "2026080111",
+      "name_en": "Grigio Antico Silver",
+      "name_zh": "玄灰银砾",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080111/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080111.md"
+    },
+    {
+      "color_code": "2026080112",
+      "name_en": "Pietra Grey Lattice",
+      "name_zh": "玄灰直网",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080112/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080112.md"
+    },
+    {
+      "color_code": "2026080113",
+      "name_en": "Marron Glace Cloud",
+      "name_zh": "暖棕云影",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080113/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080113.md"
+    },
+    {
+      "color_code": "2026080114",
+      "name_en": "Calacatta Lilac Gold",
+      "name_zh": "紫金云白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026080114/",
+      "markdown_url": "https://eterna-stone.com/collection/2026080114.md"
+    },
+    {
+      "color_code": "2026090101",
+      "name_en": "Carrara",
+      "name_zh": "卡拉拉白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090101/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090101.md"
+    },
+    {
+      "color_code": "2026090102",
+      "name_en": "Statuario Altissimo",
+      "name_zh": "雪线雕刻白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090102/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090102.md"
+    },
+    {
+      "color_code": "2026090103",
+      "name_en": "Statuario Venato",
+      "name_zh": "流云雕刻白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold",
+        "flow"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090103/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090103.md"
+    },
+    {
+      "color_code": "2026090104",
+      "name_en": "Arabescato Corchia",
+      "name_zh": "银脉大花白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090104/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090104.md"
+    },
+    {
+      "color_code": "2026090105",
+      "name_en": "Arabescato Vagli",
+      "name_zh": "水墨大花白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090105/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090105.md"
+    },
+    {
+      "color_code": "2026090106",
+      "name_en": "Calacatta Vagli",
+      "name_zh": "雾脉鱼肚白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold",
+        "flow"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090106/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090106.md"
+    },
+    {
+      "color_code": "2026090107",
+      "name_en": "Calacatta Eros",
+      "name_zh": "暖丝鱼肚白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090107/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090107.md"
+    },
+    {
+      "color_code": "2026090108",
+      "name_en": "Calacatta Luxe",
+      "name_zh": "金丝鱼肚白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090108/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090108.md"
+    },
+    {
+      "color_code": "2026090109",
+      "name_en": "Calacatta Mediceo",
+      "name_zh": "美第奇金",
+      "colorway": null,
+      "family": "gold",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090109/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090109.md"
+    },
+    {
+      "color_code": "2026090110",
+      "name_en": "Calacatta Macchia Vecchia",
+      "name_zh": "金晕鱼肚白",
+      "colorway": null,
+      "family": "gold",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Light ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090110/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090110.md"
+    },
+    {
+      "color_code": "2026090111",
+      "name_en": "Pulpis Brown",
+      "name_zh": "卡布奇诺",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090111/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090111.md"
+    },
+    {
+      "color_code": "2026090112",
+      "name_en": "Arabescato Corchia Silver",
+      "name_zh": "霜银大花",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "bold"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090112/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090112.md"
+    },
+    {
+      "color_code": "2026090113",
+      "name_en": "Fior Di Bosco Frost",
+      "name_zh": "银霜大脉",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090113/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090113.md"
+    },
+    {
+      "color_code": "2026090114",
+      "name_en": "Bianco Lasa",
+      "name_zh": "雪丝白",
+      "colorway": null,
+      "family": "white",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Light ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026090114/",
+      "markdown_url": "https://eterna-stone.com/collection/2026090114.md"
+    },
+    {
+      "color_code": "2026100101",
+      "name_en": "Cloudy Grey Silver",
+      "name_zh": "银雾灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100101/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100101.md"
+    },
+    {
+      "color_code": "2026100102",
+      "name_en": "Silver Wave Graphite",
+      "name_zh": "银浪墨灰",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow",
+        "layered"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100102/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100102.md"
+    },
+    {
+      "color_code": "2026100103",
+      "name_en": "Pietra Grey Dusk",
+      "name_zh": "暮岩灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100103/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100103.md"
+    },
+    {
+      "color_code": "2026100104",
+      "name_en": "Grigio Siderale Crystal",
+      "name_zh": "蓝灰晶影",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "flow",
+        "speckle"
+      ],
+      "look_descriptor_en": "Blue ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100104/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100104.md"
+    },
+    {
+      "color_code": "2026100105",
+      "name_en": "Avorio Segesta Cream",
+      "name_zh": "奶油云纱",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100105/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100105.md"
+    },
+    {
+      "color_code": "2026100106",
+      "name_en": "Palissandro Bluette Linear",
+      "name_zh": "蓝月流纹",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Blue ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100106/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100106.md"
+    },
+    {
+      "color_code": "2026100107",
+      "name_en": "Pietra Grey Vertical",
+      "name_zh": "烟云直脉",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "layered"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100107/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100107.md"
+    },
+    {
+      "color_code": "2026100108",
+      "name_en": "Cloudy Grey Noir",
+      "name_zh": "墨云灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100108/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100108.md"
+    },
+    {
+      "color_code": "2026100109",
+      "name_en": "Grigio Ondulato Silver",
+      "name_zh": "苍山白浪",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow",
+        "layered"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100109/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100109.md"
+    },
+    {
+      "color_code": "2026100110",
+      "name_en": "Cloudy Grey Rock",
+      "name_zh": "云岩灰",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "flow",
+        "speckle"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100110/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100110.md"
+    },
+    {
+      "color_code": "2026100111",
+      "name_en": "Grey Ash Basalt",
+      "name_zh": "苍岩烟影",
+      "colorway": null,
+      "family": "cloud",
+      "textures": [
+        "fine",
+        "flow"
+      ],
+      "look_descriptor_en": "Dark ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100111/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100111.md"
+    },
+    {
+      "color_code": "2026100112",
+      "name_en": "Bardiglio Nuvolato Ridge",
+      "name_zh": "云岭灰",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "bold",
+        "flow"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100112/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100112.md"
+    },
+    {
+      "color_code": "2026100113",
+      "name_en": "Emperador Grey Silver",
+      "name_zh": "深灰银网",
+      "colorway": null,
+      "family": "fine",
+      "textures": [
+        "fine",
+        "network"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026100113/",
+      "markdown_url": "https://eterna-stone.com/collection/2026100113.md"
+    },
+    {
+      "color_code": "2026120801",
+      "name_en": "Silver Vein Travertine",
+      "name_zh": "银灰洞石",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026120801/",
+      "markdown_url": "https://eterna-stone.com/collection/2026120801.md"
+    },
+    {
+      "color_code": "2026120802",
+      "name_en": "Honed Beige Travertine",
+      "name_zh": "米黄洞石",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026120802/",
+      "markdown_url": "https://eterna-stone.com/collection/2026120802.md"
+    },
+    {
+      "color_code": "2026120803",
+      "name_en": "Rosso Vein Travertine",
+      "name_zh": "红脉洞石",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026120803/",
+      "markdown_url": "https://eterna-stone.com/collection/2026120803.md"
+    },
+    {
+      "color_code": "2026121101",
+      "name_en": "Monet Garden Breccia",
+      "name_zh": "莫奈花园",
+      "colorway": null,
+      "family": "crystal",
+      "textures": [
+        "speckle"
+      ],
+      "look_descriptor_en": "Warm ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026121101/",
+      "markdown_url": "https://eterna-stone.com/collection/2026121101.md"
+    },
+    {
+      "color_code": "2026121201",
+      "name_en": "Alabaster Vein Travertine",
+      "name_zh": "米白直纹洞石",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026121201/",
+      "markdown_url": "https://eterna-stone.com/collection/2026121201.md"
+    },
+    {
+      "color_code": "2026121202",
+      "name_en": "Warm Beige Limestone",
+      "name_zh": "暖米沉积岩",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Grey ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026121202/",
+      "markdown_url": "https://eterna-stone.com/collection/2026121202.md"
+    },
+    {
+      "color_code": "2026121203",
+      "name_en": "Light Beige Vein Travertine",
+      "name_zh": "浅米层纹洞石",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026121203/",
+      "markdown_url": "https://eterna-stone.com/collection/2026121203.md"
+    },
+    {
+      "color_code": "2026121204",
+      "name_en": "Warm Cream Vein Travertine",
+      "name_zh": "暖米直纹洞石",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026121204/",
+      "markdown_url": "https://eterna-stone.com/collection/2026121204.md"
+    },
+    {
+      "color_code": "2026121206",
+      "name_en": "Light Beige Cloud Travertine",
+      "name_zh": "浅米云纹洞石",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow",
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground with gold-toned veining",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026121206/",
+      "markdown_url": "https://eterna-stone.com/collection/2026121206.md"
+    },
+    {
+      "color_code": "2026121207",
+      "name_en": "Ivory Cloud Travertine",
+      "name_zh": "象牙云影洞石",
+      "colorway": null,
+      "family": "strata",
+      "textures": [
+        "flow",
+        "layered"
+      ],
+      "look_descriptor_en": "Warm ground",
+      "material": "3D-printed quartz stone (engineered quartz)",
+      "custom_size_mm": "1400-2000 x 2000-3500",
+      "custom_thickness_mm": "12-30",
+      "finishes": [
+        "polished",
+        "matte",
+        "leather"
+      ],
+      "url_en": "https://eterna-stone.com/collection/2026121207/",
+      "markdown_url": "https://eterna-stone.com/collection/2026121207.md"
+    }
+  ]
+}
