@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://eterna-stone.com/#org",
+      "name": "Eterna Stone",
+      "alternateName": [
+        "艾纳诗顿",
+        "EternaStone"
+      ],
+      "legalName": "Foshan Hengyi Stone Co., Ltd.",
+      "url": "https://eterna-stone.com",
+      "logo": "https://eterna-stone.com/media/brand/icon-512.png",
+      "email": "longwuyang@eterna-stone.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Foshan",
+        "addressRegion": "Guangdong",
+        "addressCountry": "CN"
+      },
+      "founder": {
+        "@id": "https://eterna-stone.com/#founder-wuyang-long"
+      },
+      "parentOrganization": [
+        {
+          "@type": "Organization",
+          "name": "Guangdong Gongkee Industrial Co., Ltd.",
+          "url": "https://gongkee.com/"
+        }
+      ],
+      "sameAs": [
+        "https://www.youtube.com/@eternastone-gongkee",
+        "https://github.com/icreatime/engineered-printed-quartz-slab-buyer-handbook"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://eterna-stone.com/#founder-wuyang-long",
+      "name": "Wuyang Long",
+      "alternateName": "龙伍洋",
+      "jobTitle": "Co-Founder",
+      "worksFor": {
+        "@id": "https://eterna-stone.com/#org"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/wuyang-long/",
+        "https://github.com/icreatime"
+      ]
+    }
+  ]
+}
