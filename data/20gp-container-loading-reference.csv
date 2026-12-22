@@ -1,0 +1,7 @@
+slab_width_mm,slab_length_mm,thickness_mm,slab_area_sqm,planning_density_t_per_m3,est_slab_weight_kg,planning_20gp_max_payload_t,est_max_slabs_by_weight,est_total_sqm_20gp,est_a_frames_20gp,notes
+1600,3200,15,5.12,2.40,184.3,27.0,140,716.8,7,"Planning estimate (approx. 1.0-1.2 t tare deducted for A-frame steel/timber dunnage); final loading plan confirmed per port road-weight limit & quote"
+1600,3200,20,5.12,2.40,245.8,27.0,105,537.6,7,"Standard countertop thickness; US/EU road axle limits may cap payload around 20-24 t"
+1600,3200,30,5.12,2.40,368.6,27.0,70,358.4,7,"Heavy North American/hospitality thickness; confirm destination road weight cap"
+1800,3500,20,6.30,2.40,302.4,27.0,85,535.5,7,"Oversized island/waterfall format; confirm crane/forklift handling at warehouse"
+2000,3500,20,7.00,2.40,336.0,27.0,76,532.0,7,"Maximum jumbo slab format (2000 x 3500 mm); check open-top or heavy-duty 20GP crate clearance"
+2000,3500,30,7.00,2.40,504.0,27.0,51,357.0,7,"Maximum jumbo 30 mm format; verify port and inland road axle rules before booking"
